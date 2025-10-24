@@ -4,7 +4,7 @@
 # total numbers of meal whole month
 # how many meals taken by persons
 
-# Output
+# Outputs
 # meal cost for each person
 
 
